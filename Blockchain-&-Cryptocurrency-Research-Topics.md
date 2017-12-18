@@ -45,24 +45,6 @@ e.g. in objective protocols and subjective protocols
 ### Existing Literature
 *  
 
-## Topic 4. Modeling Participant Behavior In Cryptoeconomic Protocols
-* Simple (crash) faults
-* Byzantine faults (arbitrary)
-* Byzantine-Altruistic-Rational (BAR) model
-* Uncoordinated majority (e.g., as in selfish mining)
-* Coordinated choice
-* Bribing attacker (as in P+epsilon attacks or iceman)
-* Behavioral economics models (endowment effect, loss aversion, morality, etc.)
-* Blackmail
-* Quantifying cooperative interactions among agents
-
-### Existing Literature
-*  
-
-##
-
-##
-##
 
 
 # Applied Research Topics
@@ -74,6 +56,8 @@ Scaling up blockchains to handle intensive global workloads for both permissionl
 ### Ongoing Projects
 * Plasma
 * TrueBit 
+* [Generalized State Channels; Liam Horne, Jeff Coleman](https://medium.com/l4-media/generalized-state-channels-on-ethereum-de0357f5fb44)
+* [Sprites & State Channels; Andrew Miller](https://arxiv.org/abs/1702.05812)
 
 ## Topic 3: Correctness By Design & Construction 
 Making it easy, and even automatic, for blockchain developers to produce secure protocols and code, by utilizing (1) programming language techniques to create correct code, and (2) cryptographic protocols with security proofs.
@@ -86,6 +70,30 @@ Supporting a robust ecosystem of trustworthy data feeds for blockchains and cont
 
 ## Topic 6: Safety & Compliance 
 Enabling techniques and protocols for effective monitoring and targeted intervention in blockchains, informed by evaluations of traditional contract law and risks of crime in smart contracts.
+
+## Topic 7: Interoperability of Blockchains
+Blockchain interoperability aims to make easier the process of independently designed blockchains to integrate well with each other, in a common protocol. 
+
+* Hash timelock atomic swaps
+* Relays 
+
+### Ongoing Projects
+* Tendermint
+* 0x Protocol 
+
+# Tactical Research Topics
+
+## Modeling Participant Behavior In Cryptoeconomic Protocols
+### Potential Subtopics
+* 1. Simple (crash) faults
+* 2. Byzantine faults (arbitrary)
+* 3. [Byzantine-Altruistic-Rational (BAR) model](http://www.cs.utexas.edu/users/dahlin/projects/bft/#BAR)
+* 4. Uncoordinated majority (e.g., as in selfish mining)
+* 5. Coordinated choice
+* 6. Bribing attacker (as in P+epsilon attacks or iceman)
+* 7. Behavioral economics models (endowment effect, loss aversion, morality, etc.)
+* 8. Blackmail
+* 9. Quantifying cooperative interactions among agents
 
 
 
