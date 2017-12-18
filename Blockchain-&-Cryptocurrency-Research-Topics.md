@@ -1,22 +1,30 @@
-# Cryptoeconomics: Research Opportunities
+# Cryptoeconomics & More: Blockchain Research Opportunities
 
-This document aims to compile together different efforts to work towards both applied and fundamental cryptoeconomic research, to give a good picture of the outstanding topics of research and ongoing efforts towards solving these issues. The goal is for this to serve as a central repository for those interested in getting involved in research to see areas where immediate contributions can be made to the ecosystem. 
+This document aims to compile together different efforts to work towards both applied and fundamental blockchain and cryptoeconomic research. The goal is to give a broad picture of the outstanding topics of research and current community efforts. The intention for this document is to be a central repository for those interested. Whether simple intellectual curiousity, or looking to get involved in research, here are areas where immediate contributions can be made to the ecosystem. 
 
-This list draws heavily from multiple sources, including the Ethereum Foundation, Princeton University, and {}. 
+This list draws heavily from multiple sources, including the Ethereum Foundation, IC3, and []. 
 
-[SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies](http://www.jbonneau.com/doc/BMCNKF15-IEEESP-bitcoin.pdf)
-[Decentralized Systems Lab: University of Illinois, Department of Electrical & Computer Engineering](http://decentralize.ece.illinois.edu/)
+_A note to early contributers:_ Before distributing this compiled list, we plan to to reach out to the parties cited to ensure they understand our goal is simply to compile (and make easier) the process for people to see the different work being done in the cryptocurrency space, and to increase visibility for potential research collaborations. 
+
+* [**SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies**](http://www.jbonneau.com/doc/BMCNKF15-IEEESP-bitcoin.pdf)
+* [**Decentralized Systems Lab: University of Illinois, Department of Electrical & Computer Engineering**](http://decentralize.ece.illinois.edu/)
+* **Ethereum Foundation: Research Problems** [**(Vlad Zamfir)**](https://github.com/ethereum/research/wiki/Problems) |
+[**(David Ernst)**](https://github.com/ethereum/wiki/wiki/Problems#11-decentralized-public-goods-incentivization)
+* [**The Initiative For Cryptocurrencies & Smart Contracts: Cornell University**](http://www.initc3.org/projects.html)
+
+
+
 
 # Fundamental Research Topics
 
-## Topic 1. Economics <-> Distributed Systems 
+## Topic 1. Economics in Distributed Systems 
 1. Define, outline, and test algorithmic incentive mechanisms which provide cryptoeconomic security  
 
 ### Existing Literature
 * [**"Distributed Systems Meets Economics";** Wang, Microsoft Research Asia](https://www.usenix.org/legacy/event/hotcloud10/tech/full_papers/WangH.pdf)
 * [**"Understanding Incentives: Mechanism Design Becomes Algorithm Design";** Cai, MIT](https://arxiv.org/pdf/1305.4002.pdf)
  
-## Topic 2. Limits Of Decentralization
+## Topic 2. Exploring The Limits Of Decentralization
 
 ### Existing Literature
 *  What centralized protocols can be decentralized (while preserving guarantees)?
@@ -32,13 +40,12 @@ Limits to fault tolerance
 e.g. in objective protocols and subjective protocols
 
 
-
 ## Topic 3. Coordination Costs
 
 ### Existing Literature
 *  
 
-## Topic 4. Modeling Participant Behaviors 
+## Topic 4. Modeling Participant Behavior In Cryptoeconomic Protocols
 * Simple (crash) faults
 * Byzantine faults (arbitrary)
 * Byzantine-Altruistic-Rational (BAR) model
@@ -58,6 +65,30 @@ e.g. in objective protocols and subjective protocols
 ##
 
 
-# Cryptoeconomics: Applied Research Topics
+# Applied Research Topics
 
-## 1. Tragedy of the Commons
+## Topic 1: Tragedy of the Commons
+## Topic 2: Scaling and Performance of Blockchains
+Scaling up blockchains to handle intensive global workloads for both permissionless decentralized blockchains, and permissioned/consortium blockchains supporting > 100,000 transactions/sec.
+
+### Ongoing Projects
+* Plasma
+* TrueBit 
+
+## Topic 3: Correctness By Design & Construction 
+Making it easy, and even automatic, for blockchain developers to produce secure protocols and code, by utilizing (1) programming language techniques to create correct code, and (2) cryptographic protocols with security proofs.
+
+## Topic 4: Confidentiality 
+Combining transparency with confidentiality in blockchains, by utilizing (1) cryptographic techniques, as well as (2) trusted-hardware.
+
+## Topic 5: Authenticated Data Feeds 
+Supporting a robust ecosystem of trustworthy data feeds for blockchains and contributing high-trust data feed solutions.
+
+## Topic 6: Safety & Compliance 
+Enabling techniques and protocols for effective monitoring and targeted intervention in blockchains, informed by evaluations of traditional contract law and risks of crime in smart contracts.
+
+
+
+
+
+
