@@ -39,7 +39,41 @@ What centralized protocols can be decentralized (while preserving guarantees)?
 * 
 
 # Applied Research Topics
-## Topic 1: Tragedy of the Commons
+
+## Topic 1: Scalability & Performance of Blockchains
+Scaling up blockchains to handle intensive global workloads for both permissionless decentralized blockchains, and permissioned/consortium blockchains supporting > 100,000 transactions/sec.
+
+### Ongoing Projects
+* Plasma
+* TrueBit 
+* [Generalized State Channels; Liam Horne, Jeff Coleman](https://medium.com/l4-media/generalized-state-channels-on-ethereum-de0357f5fb44)
+* [Sprites & State Channels; Andrew Miller](https://arxiv.org/abs/1702.05812)
+* Sharding 
+* [Ethereum Scalability R&D Subsidy Programs](https://blog.ethereum.org/2018/01/02/ethereum-scalability-research-development-subsidy-programs/)
+
+## Topic 2: Correctness By Design & Construction 
+Making it easy, and even automatic, for blockchain developers to produce secure protocols and code, by utilizing (1) programming language techniques to create correct code, and (2) cryptographic protocols with security proofs.
+
+## Topic 3: Confidentiality 
+Combining transparency with confidentiality in blockchains, by utilizing (1) cryptographic techniques, as well as (2) trusted-hardware.
+
+## Topic 4: Authenticated Data Feeds 
+Supporting a robust ecosystem of trustworthy data feeds for blockchains and contributing high-trust data feed solutions.
+
+## Topic 5: Safety & Compliance 
+Enabling techniques and protocols for effective monitoring and targeted intervention in blockchains, informed by evaluations of traditional contract law and risks of crime in smart contracts.
+
+## Topic 6: Interoperability of Blockchains
+Blockchain interoperability aims to make easier the process of independently designed blockchains to integrate well with each other, in a common protocol. 
+
+* Hash timelock atomic swaps
+* Relays 
+
+### Ongoing Projects
+* Tendermint
+* 0x Protocol
+
+## Topic 7: Tragedy of the Commons
 Forked directly from [Ethereum Foundation - Problems (old)](https://github.com/ethereum/wiki/wiki/Problems#11-decentralized-public-goods-incentivization).
 
 Problem: Come up with and implement methods for incentivizing public goods production in a decentralized environment.
@@ -58,40 +92,6 @@ Problem: Come up with and implement methods for incentivizing public goods produ
 * [Tragedy of the Commons. Hardin, Garrett. Science, 1968](http://science.sciencemag.org/content/162/3859/1243.full) 
 * [Rules, Games, & Common Pool Resources. (Ostrom)](https://books.google.com/books?hl=en&lr=&id=DgmLa8gPo4gC&oi=fnd&pg=PR13&dq=Common+Pool+Resource+ostrom&ots=N5TCtkwgRJ&sig=3BbBRaMwhly7Ho-C7eBnWciyXx4#v=onepage&q=Common%20Pool%20Resource%20ostrom&f=false) 
 
-
-
-## Topic 2: Scaling and Performance of Blockchains
-Scaling up blockchains to handle intensive global workloads for both permissionless decentralized blockchains, and permissioned/consortium blockchains supporting > 100,000 transactions/sec.
-
-### Ongoing Projects
-* Plasma
-* TrueBit 
-* [Generalized State Channels; Liam Horne, Jeff Coleman](https://medium.com/l4-media/generalized-state-channels-on-ethereum-de0357f5fb44)
-* [Sprites & State Channels; Andrew Miller](https://arxiv.org/abs/1702.05812)
-* Sharding 
-* [Ethereum Scalability R&D Subsidy Programs](https://blog.ethereum.org/2018/01/02/ethereum-scalability-research-development-subsidy-programs/)
-
-## Topic 3: Correctness By Design & Construction 
-Making it easy, and even automatic, for blockchain developers to produce secure protocols and code, by utilizing (1) programming language techniques to create correct code, and (2) cryptographic protocols with security proofs.
-
-## Topic 4: Confidentiality 
-Combining transparency with confidentiality in blockchains, by utilizing (1) cryptographic techniques, as well as (2) trusted-hardware.
-
-## Topic 5: Authenticated Data Feeds 
-Supporting a robust ecosystem of trustworthy data feeds for blockchains and contributing high-trust data feed solutions.
-
-## Topic 6: Safety & Compliance 
-Enabling techniques and protocols for effective monitoring and targeted intervention in blockchains, informed by evaluations of traditional contract law and risks of crime in smart contracts.
-
-## Topic 7: Interoperability of Blockchains
-Blockchain interoperability aims to make easier the process of independently designed blockchains to integrate well with each other, in a common protocol. 
-
-* Hash timelock atomic swaps
-* Relays 
-
-### Ongoing Projects
-* Tendermint
-* 0x Protocol
 
 # Tactical Research Topics
 ## Modeling Participant Behavior In Cryptoeconomic Protocols
