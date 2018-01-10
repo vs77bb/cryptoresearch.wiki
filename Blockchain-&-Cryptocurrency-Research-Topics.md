@@ -55,6 +55,8 @@ Scaling up blockchains to handle intensive global workloads for both permissionl
 * TrueBit 
 * [Generalized State Channels; Liam Horne, Jeff Coleman](https://medium.com/l4-media/generalized-state-channels-on-ethereum-de0357f5fb44)
 * [Sprites & State Channels; Andrew Miller](https://arxiv.org/abs/1702.05812)
+* Sharding 
+* [Ethereum Scalability R&D Subsidy Programs](https://blog.ethereum.org/2018/01/02/ethereum-scalability-research-development-subsidy-programs/)
 
 ## Topic 3: Correctness By Design & Construction 
 Making it easy, and even automatic, for blockchain developers to produce secure protocols and code, by utilizing (1) programming language techniques to create correct code, and (2) cryptographic protocols with security proofs.
@@ -76,7 +78,7 @@ Blockchain interoperability aims to make easier the process of independently des
 
 ### Ongoing Projects
 * Tendermint
-* 0x Protocol 
+* 0x Protocol
 
 # Tactical Research Topics
 ## Modeling Participant Behavior In Cryptoeconomic Protocols
