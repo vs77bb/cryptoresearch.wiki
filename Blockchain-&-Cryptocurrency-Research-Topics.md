@@ -9,7 +9,7 @@ This list draws heavily from multiple sources, including the Ethereum Foundation
 _A note to early contributers:_ Before distributing this compiled list, we plan to to reach out to the parties cited to ensure they understand our goal is simply to compile (and make easier) the process for people to see the different work being done in the cryptocurrency space, and to increase visibility for potential research collaborations. 
 
 * [**SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies**](http://www.jbonneau.com/doc/BMCNKF15-IEEESP-bitcoin.pdf)
-* [**Decentralized Systems Lab: University of Illinois, Department of Electrical & Computer Engineering**](http://decentralize.ece.illinois.edu/)
+* [**Decentralized Systems Lab: University of Illinois, Dept of Electrical & Computer Engineering**](http://decentralize.ece.illinois.edu/)
 * **Ethereum Foundation: Research Problems** [**(Vlad Zamfir)**](https://github.com/ethereum/research/wiki/Problems) |
 [**(David Ernst)**](https://github.com/ethereum/wiki/wiki/Problems#11-decentralized-public-goods-incentivization)
 * [**The Initiative For Cryptocurrencies & Smart Contracts: Cornell University**](http://www.initc3.org/projects.html)
@@ -24,7 +24,7 @@ Define, outline, and test algorithmic incentive mechanisms which provide cryptoe
 * [**"Understanding Incentives: Mechanism Design Becomes Algorithm Design";** Cai, MIT](https://arxiv.org/pdf/1305.4002.pdf)
  
 ## Topic 2. Exploring The Limits Of Decentralization
-What centralized protocols can be decentralized (while preserving guarantees) 
+What centralized protocols can be decentralized (while preserving guarantees)?
 * At what cost in protocol overhead?
 * Are there limits to scalability?
 * Only because of the requirement for shared state?
@@ -44,7 +44,20 @@ Forked directly from [Ethereum Foundation - Problems (old)](https://github.com/e
 
 Problem: Come up with and implement methods for incentivizing public goods production in a decentralized environment.
 
-One of the challenges in economic systems in general is the problem of "public goods". For example, suppose that there is a scientific research project which will cost $1 million to complete, and it is known that if it is completed the resulting research will save one million people $5 each. In total, the social benefit is clear: if everyone contributes $1, then each individual person will see a benefit of $5 - $1 = $4 for $4 million total. However, the problem is that from the point of view of each individual person contributing does not make sense - whether or not you contribute has close to zero bearing on whether enough money will be collected, so everyone has the incentive to sit out and let everyone else throw their money in, with the result that no one does.
+> The tragedy of the commons develops in this way. Picture a pasture open to all. It is to be expected that each herdsman will try to keep as many cattle as possible on the commons. Such an arrangement may work reasonably satisfactorily for centuries because tribal wars, poaching, and disease keep the numbers of both man and beast well below the carrying capacity of the land. Finally, however, comes the day of reckoning, that is, the day when the long-desired goal of social stability becomes a reality. At this point, the inherent logic of the commons remorselessly generates tragedy.
+
+> As a rational being, each herdsman seeks to maximize his gain. Explicitly or implicitly, more or less consciously, he asks, "What is the utility to me of adding one more animal to my herd?" This utility has one negative and one positive component.
+
+> 1) The positive component is a function of the increment of one animal. Since the herdsman receives all the proceeds from the sale of the additional animal, the positive utility is nearly +1.
+
+> 2) The negative component is a function of the additional overgrazing created by one more animal. Since, however, the effects of overgrazing are shared by all the herdsmen, the negative utility for any particular decision-making herdsman is only a fraction of –1.
+
+> Adding together the component partial utilities, the rational herdsman concludes that the only sensible course for him to pursue is to add another animal to his herd. And another; and another... But this is the conclusion reached by each and every rational herdsman sharing a commons. Therein is the tragedy. Each man is locked into a system that compels him to increase his herd without limit--in a world that is limited. Ruin is the destination toward which all men rush, each pursuing his own best interest in a society that believes in the freedom of the commons. Freedom in a commons brings ruin to all.
+
+### Existing Literature
+* [Tragedy of the Commons. Hardin, Garrett. Science, 1968](http://science.sciencemag.org/content/162/3859/1243.full) 
+* [Rules, Games, & Common Pool Resources. (Ostrom)](https://books.google.com/books?hl=en&lr=&id=DgmLa8gPo4gC&oi=fnd&pg=PR13&dq=Common+Pool+Resource+ostrom&ots=N5TCtkwgRJ&sig=3BbBRaMwhly7Ho-C7eBnWciyXx4#v=onepage&q=Common%20Pool%20Resource%20ostrom&f=false) 
+
 
 
 ## Topic 2: Scaling and Performance of Blockchains
