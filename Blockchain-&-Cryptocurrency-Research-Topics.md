@@ -14,30 +14,6 @@ _A note to early contributers:_ Before distributing this compiled list, we plan 
 [**(David Ernst)**](https://github.com/ethereum/wiki/wiki/Problems#11-decentralized-public-goods-incentivization)
 * [**The Initiative For Cryptocurrencies & Smart Contracts: Cornell University**](http://www.initc3.org/projects.html)
 
-# Fundamental Research Topics
-
-## Topic 1. Economics in Distributed Systems 
-Define, outline, and test algorithmic incentive mechanisms which provide cryptoeconomic security.   
-
-### Existing Literature
-* [**"Distributed Systems Meets Economics";** Wang, Microsoft Research Asia](https://www.usenix.org/legacy/event/hotcloud10/tech/full_papers/WangH.pdf)
-* [**"Understanding Incentives: Mechanism Design Becomes Algorithm Design";** Cai, MIT](https://arxiv.org/pdf/1305.4002.pdf)
- 
-## Topic 2. Exploring The Limits Of Decentralization
-What centralized protocols can be decentralized (while preserving guarantees)?
-* At what cost in protocol overhead?
-* Are there limits to scalability?
-* Only because of the requirement for shared state?
-* At what cost in incentivization? What are the limits to incentivization?
-* Limits to attribution
-* Limits to mechanism budgets
-* With how much security (against coordinated choice, trusted majority required)?
-* Limits to fault tolerance
-* e.g. in objective protocols and subjective protocols
-
-### Existing Literature
-* 
-
 # Applied Research Topics
 
 ## Topic 1: Scalability & Performance of Blockchains
@@ -92,8 +68,34 @@ Problem: Come up with and implement methods for incentivizing public goods produ
 * [Tragedy of the Commons. Hardin, Garrett. Science, 1968](http://science.sciencemag.org/content/162/3859/1243.full) 
 * [Rules, Games, & Common Pool Resources. (Ostrom)](https://books.google.com/books?hl=en&lr=&id=DgmLa8gPo4gC&oi=fnd&pg=PR13&dq=Common+Pool+Resource+ostrom&ots=N5TCtkwgRJ&sig=3BbBRaMwhly7Ho-C7eBnWciyXx4#v=onepage&q=Common%20Pool%20Resource%20ostrom&f=false) 
 
+# Fundamental Research Topics
 
-# Tactical Research Topics
+## Topic 1. Economics in Distributed Systems 
+Define, outline, and test algorithmic incentive mechanisms which provide cryptoeconomic security.   
+
+### Existing Literature
+* [**"Distributed Systems Meets Economics";** Wang, Microsoft Research Asia](https://www.usenix.org/legacy/event/hotcloud10/tech/full_papers/WangH.pdf)
+* [**"Understanding Incentives: Mechanism Design Becomes Algorithm Design";** Cai, MIT](https://arxiv.org/pdf/1305.4002.pdf)
+ 
+## Topic 2. Exploring The Limits Of Decentralization
+What centralized protocols can be decentralized (while preserving guarantees)?
+* At what cost in protocol overhead?
+* Are there limits to scalability?
+* Only because of the requirement for shared state?
+* At what cost in incentivization? What are the limits to incentivization?
+* Limits to attribution
+* Limits to mechanism budgets
+* With how much security (against coordinated choice, trusted majority required)?
+* Limits to fault tolerance
+* e.g. in objective protocols and subjective protocols
+
+### Existing Literature
+* 
+
+# Potential Further Research Topics (TBD)
+## Coordination Costs
+Economists typically talk about “transaction costs” but I’m deliberately using the term “coordination costs”. Transactions (a la Coase) typically involve money, and certainly require at least contractual obligations. Coordination by contrast only depends on voluntary cooperation. Transaction costs will always be higher than coordination costs, because transactions require the ability to enforce the terms of the transaction. This imposes additional costs — often enormously larger costs.
+
 ## Modeling Participant Behavior In Cryptoeconomic Protocols
 ### Potential Subtopics
 * 1. Simple (crash) faults
@@ -105,7 +107,3 @@ Problem: Come up with and implement methods for incentivizing public goods produ
 * 7. Behavioral economics models (endowment effect, loss aversion, morality, etc.)
 * 8. Blackmail
 * 9. Quantifying cooperative interactions among agents
-
-# Potential Research Topics (TBD)
-## Coordination Costs
-Economists typically talk about “transaction costs” but I’m deliberately using the term “coordination costs”. Transactions (a la Coase) typically involve money, and certainly require at least contractual obligations. Coordination by contrast only depends on voluntary cooperation. Transaction costs will always be higher than coordination costs, because transactions require the ability to enforce the terms of the transaction. This imposes additional costs — often enormously larger costs.
